@@ -1,0 +1,7 @@
+{
+  "name": "HFG Analyzer",
+  "description": "Ingeniería de prompts de alta fidelidad especializada en anatomía humana y fotorrealismo.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
